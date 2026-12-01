@@ -4,6 +4,8 @@ A quick recap, for after you've read [deep-dive.md](./deep-dive.md). If you have
 
 Useful background: [IOS013](../IOS013/revision.md) (where UIKit, SwiftUI and Core Animation sit relative to each other).
 
+Practice programs: `Practice/swiftui-views-navigation-programs.csv` → `SWU001`–`SWU067` (harness, view-as-value, `@ViewBuilder`, composition, identity, update cycle, layout) plus capstones `SWU120`–`SWU121`.
+
 ---
 
 ## The problem
