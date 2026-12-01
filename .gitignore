@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Editor / tooling
+.vscode/
+.idea/
+*.swp
+
+# Claude Code local overrides (keep CLAUDE.md tracked)
+.claude/settings.local.json

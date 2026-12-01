@@ -1,0 +1,51 @@
+Concept_ID,Technology,Category,Subcategory,Concept,Difficulty,Learning_Objective,Status
+IOS001,iOS,Application Development,Lifecycle,App Lifecycle and State Transitions,Intermediate,Explain AppDelegate SceneDelegate and application state transitions,Active
+IOS002,iOS,Application Development,View Controller,UIViewController Lifecycle and View Appearance Callbacks,Advanced,Explain view controller callbacks view hierarchy loading and memory warnings,Active
+IOS003,iOS,Application Development,Scene,Scene Lifecycle and Multi Window Support,Advanced,Explain scene based lifecycle multi window state restoration and session handling,Active
+IOS004,iOS,Application Development,Navigation,UIKit Navigation and Modal Presentation,Advanced,Explain navigation controllers modal presentation styles and transitions,Active
+IOS005,iOS,Application Development,Deep Linking,URL Schemes Universal Links and App Deep Linking,Intermediate,Explain custom URL schemes universal links and routing resolution,Active
+IOS006,iOS,Application Development,App Extensions,App Extensions and Shared Containers,Advanced,Explain extension types app groups and shared data containers,Active
+IOS007,iOS,Application Development,SwiftUI,SwiftUI Declarative UI and View Composition,Advanced,Explain view composition view builders and declarative rendering,Active
+IOS008,iOS,Application Development,Layout,Auto Layout Constraint System and View Hierarchy,Advanced,Explain constraint resolution layout passes and intrinsic content size,Active
+IOS009,iOS,Application Development,Notifications,Local and Remote Push Notifications,Intermediate,Explain notification registration delivery and payload handling,Active
+IOS010,iOS,Application Development,SwiftUI,SwiftUI Navigation and State Driven Routing,Advanced,Explain NavigationStack state driven navigation and deep link routing,Active
+IOS011,iOS,Application Development,Background Execution,Background Execution Modes and Background Tasks Framework,Advanced,Compare background execution mechanisms and explain scheduling guarantees,Active
+IOS012,iOS,Application Development,Interoperability,UIKit and SwiftUI Interoperability,Advanced,Explain UIViewRepresentable UIHostingController and hybrid view hierarchies,Active
+IOS013,iOS,OS Internals,Architecture,iOS Architecture Layers,Advanced,Explain Darwin Core OS Core Services Media and Cocoa Touch layers,Active
+IOS014,iOS,OS Internals,Boot,iOS Boot Process and launchd,Expert,Explain boot stages secure boot chain and launchd process management,Active
+IOS015,iOS,OS Internals,Kernel,XNU Kernel and Mach Microkernel Architecture,Expert,Explain XNU hybrid kernel Mach tasks and kernel architecture,Active
+IOS016,iOS,OS Internals,IPC,Mach Ports and XPC Services,Expert,Explain Mach IPC XPC service communication and privilege separation,Active
+IOS017,iOS,OS Internals,Process Management,iOS Process Lifecycle and App Sandbox,Advanced,Explain process creation sandbox containers and entitlement enforcement,Active
+IOS018,iOS,OS Internals,Memory Management,Jetsam and Memory Pressure Termination,Expert,Explain Jetsam memory pressure levels and process termination priority,Active
+IOS019,iOS,OS Internals,BSD Layer,BSD Layer Processes Threads and Signals,Advanced,Explain POSIX process model threading primitives and signal handling,Active
+IOS020,iOS,OS Internals,Runtime,Swift Runtime and Objective-C Runtime Bridging,Expert,Explain runtime metadata method dispatch and bridging mechanisms,Active
+IOS021,iOS,OS Internals,Compilation,LLVM Clang and Swift Compiler Pipeline,Expert,Explain compilation stages SIL optimization and whole module optimization,Active
+IOS022,iOS,OS Internals,HAL,IOKit and Hardware Abstraction,Expert,Explain IOKit driver architecture and hardware abstraction,Active
+IOS023,iOS,OS Internals,Permissions,iOS Permissions Architecture and Privacy Entitlements,Advanced,Explain privacy permission prompts entitlements and TCC enforcement,Active
+IOS024,iOS,OS Internals,Binary Format,Mach-O Binary Format Dyld and Dynamic Linking,Expert,Explain Mach-O structure dynamic linking and dyld shared cache,Active
+IOS025,iOS,Swift and Concurrency,Structured Concurrency,Swift Concurrency Async Await and Structured Concurrency,Advanced,Explain async let task groups and structured concurrency hierarchy,Active
+IOS026,iOS,Swift and Concurrency,Actors,Actors Sendable and Data Race Safety,Advanced,Explain actor isolation sendable conformance and compile time data race checks,Active
+IOS027,iOS,Swift and Concurrency,GCD,Grand Central Dispatch Queues and Quality of Service,Advanced,Explain dispatch queues QoS classes and concurrent versus serial execution,Active
+IOS028,iOS,Swift and Concurrency,OperationQueue,OperationQueue and Operation Dependencies,Advanced,Explain operation objects dependencies and cancellation,Active
+IOS029,iOS,Swift and Concurrency,Combine,Combine Publishers Subscribers and Backpressure,Advanced,Explain publisher subscriber chains operators and backpressure handling,Active
+IOS030,iOS,Swift and Concurrency,Cancellation,Task Cancellation and Cooperative Cancellation,Advanced,Explain cooperative cancellation checking and cleanup semantics,Active
+IOS031,iOS,Swift and Concurrency,Main Thread,RunLoop and Main Thread Event Handling,Expert,Explain run loop modes event sources and main thread scheduling,Active
+IOS032,iOS,Swift and Concurrency,Memory Model,Thread Safety Locks and Swift Memory Model,Advanced,Explain atomicity visibility locking primitives and race conditions,Active
+IOS033,iOS,Performance and Memory,Memory Management,ARC Retain Cycles and Memory Management,Expert,Explain reference counting strong weak unowned and retain cycle resolution,Active
+IOS034,iOS,Performance and Memory,Memory Leaks,Memory Leaks and Debugging with Instruments,Advanced,Identify memory leaks retain cycles and leaked allocations,Active
+IOS035,iOS,Performance and Memory,Rendering,Core Animation Rendering Pipeline and Frame Scheduling,Expert,Explain layer trees commit transactions and frame rendering pipeline,Active
+IOS036,iOS,Performance and Memory,Startup,App Startup Optimization and Launch Time,Advanced,Explain cold warm launch phases and startup time optimization,Active
+IOS037,iOS,Performance and Memory,Profiling,CPU GPU and Energy Performance Profiling,Advanced,Explain performance bottlenecks energy impact and profiling techniques,Active
+IOS038,iOS,Performance and Memory,Native Memory,Native Memory Management and Unsafe Pointers,Expert,Explain manual memory management unsafe pointers and buffer handling,Active
+IOS039,iOS,Performance and Memory,Diagnostics,Instruments and Xcode Memory Graph Diagnostics,Intermediate,Explain Instruments templates memory graph debugger and diagnostics,Active
+IOS040,iOS,Architecture,Application Architecture,MVVM MVC and Clean Architecture in iOS,Advanced,Compare architecture patterns and explain separation of concerns,Active
+IOS041,iOS,Architecture,Dependency Injection,Dependency Injection Patterns in Swift,Advanced,Explain constructor property and container based dependency injection,Active
+IOS042,iOS,Architecture,Persistence,Offline First Architecture Core Data and Data Synchronization,Advanced,Design local persistence synchronization and conflict resolution,Active
+IOS043,iOS,Architecture,State Management,State Management and Unidirectional Data Flow in SwiftUI,Expert,Explain state ownership data flow and single source of truth patterns,Active
+IOS044,iOS,Networking,HTTP,URLSession Networking and Interceptor Patterns,Advanced,Explain URLSession tasks delegates interceptors and connection reuse,Active
+IOS045,iOS,Networking,Caching,Caching Strategies HTTP Caching and Cache Invalidation,Advanced,Explain cache policies consistency invalidation and offline behavior,Active
+IOS046,iOS,Security,Key Management,Keychain Services and Secure Storage,Advanced,Explain Keychain access control hardware backed keys and secure storage,Active
+IOS047,iOS,Security,Distribution,Code Signing Provisioning Profiles and App Distribution,Advanced,Explain signing identities provisioning profiles and distribution channels,Active
+IOS048,iOS,Build Systems,Dependency Management,Swift Package Manager CocoaPods and Dependency Management,Advanced,Compare dependency managers and explain resolution and versioning,Active
+IOS049,iOS,Build Systems,Xcode,Xcode Build System and Build Configurations,Advanced,Explain build settings schemes configurations and build phases,Active
+IOS050,iOS,Testing,Automation,XCTest XCUITest and UI Testing Strategies,Advanced,Explain unit integration and UI testing strategies,Active

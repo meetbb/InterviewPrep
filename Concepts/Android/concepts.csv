@@ -1,0 +1,51 @@
+Concept_ID,Technology,Category,Subcategory,Concept,Difficulty,Learning_Objective,Status
+AND001,Android,Application Development,Lifecycle,Android Application Lifecycle,Intermediate,Explain the application lifecycle and its relationship with process management,Active
+AND002,Android,Application Development,Activity,Activity Lifecycle and Configuration Changes,Advanced,Explain callbacks recreation saved state and configuration changes,Active
+AND003,Android,Application Development,Fragment,Fragment Lifecycle and FragmentManager,Advanced,Explain fragment lifecycle transactions and lifecycle ownership,Active
+AND004,Android,Application Development,Activity,Activity Launch Modes and Task Management,Advanced,Explain launch modes tasks back stack and task affinity,Active
+AND005,Android,Application Development,Intent,Android Intent System and Intent Resolution,Intermediate,Explain explicit implicit intents intent filters and resolution,Active
+AND006,Android,Application Development,Services,Services Foreground Services and Bound Services,Advanced,Explain service lifecycle binding foreground execution and restrictions,Active
+AND007,Android,Application Development,Broadcast,Broadcast Receivers and Broadcast Restrictions,Intermediate,Explain broadcast delivery registration and background restrictions,Active
+AND008,Android,Application Development,Content Provider,Content Providers and URI Permissions,Advanced,Explain provider architecture URI permissions and data sharing,Active
+AND009,Android,Application Development,Jetpack Compose,Jetpack Compose Internals and Recomposition,Advanced,Explain composition recomposition state and stability,Active
+AND010,Android,Application Development,View System,View Measure Layout and Draw Passes,Advanced,Explain Android view rendering and custom view measurement,Active
+AND011,Android,Application Development,Navigation,Navigation Component and Back Stack Management,Intermediate,Explain navigation graphs destinations and back stack behavior,Active
+AND012,Android,Application Development,Background Execution,WorkManager JobScheduler and Background Execution Limits,Advanced,Compare scheduling mechanisms and explain execution guarantees,Active
+AND013,Android,OS Internals,Architecture,Android Architecture Layers,Advanced,Explain Linux Kernel HAL ART Android Runtime Framework and Applications,Active
+AND014,Android,OS Internals,Boot,Android Boot Process and Zygote,Expert,Explain boot stages init Zygote and application process specialization,Active
+AND015,Android,OS Internals,System Server,System Server and Android System Services,Expert,Explain system server startup service registration and system service communication,Active
+AND016,Android,OS Internals,Activity Manager,ActivityManagerService and ActivityTaskManagerService,Expert,Explain activity lifecycle orchestration process management and task management,Active
+AND017,Android,OS Internals,IPC,Binder IPC and Android Interface Definition Language,Expert,Explain Binder driver transactions AIDL and service communication,Active
+AND018,Android,OS Internals,Process Management,Android Process Creation UID and Application Sandboxing,Advanced,Explain Linux process isolation UID assignment and application sandboxing,Active
+AND019,Android,OS Internals,Memory Management,Low Memory Killer Daemon and Process Prioritization,Expert,Explain LMKD memory pressure adjustment and process importance,Active
+AND020,Android,OS Internals,Linux Kernel,Linux Processes Threads Scheduling and Signals,Advanced,Explain Linux scheduling context switching signals and process states,Active
+AND021,Android,OS Internals,ART,Android Runtime DEX D8 R8 and JIT AOT Compilation,Expert,Explain DEX execution ART garbage collection and compilation strategies,Active
+AND022,Android,OS Internals,HAL,Hardware Abstraction Layer and Vendor Interface,Expert,Explain HAL architecture hardware abstraction and vendor communication,Active
+AND023,Android,OS Internals,Permissions,Android Permissions Architecture and PackageManagerService,Advanced,Explain permission enforcement package installation and package management,Active
+AND024,Android,OS Internals,IPC,Binder Intents Messenger and Shared Memory,Expert,Compare Android IPC mechanisms and their architectural tradeoffs,Active
+AND025,Android,Kotlin and Concurrency,Coroutines,Kotlin Coroutines and Structured Concurrency,Advanced,Explain coroutine hierarchy structured concurrency and lifecycle integration,Active
+AND026,Android,Kotlin and Concurrency,Dispatchers,Coroutine Dispatchers Jobs and Scopes,Advanced,Explain dispatchers coroutine scopes jobs and execution contexts,Active
+AND027,Android,Kotlin and Concurrency,Flow,Kotlin Flow StateFlow and SharedFlow,Advanced,Explain cold flows hot flows state propagation and buffering,Active
+AND028,Android,Kotlin and Concurrency,Exception Handling,Cancellation Exception Handling and SupervisorJob,Expert,Explain cancellation propagation exception supervision and failure isolation,Active
+AND029,Android,Kotlin and Concurrency,Main Thread,Looper MessageQueue and Handler,Expert,Explain message dispatch thread affinity and event loop behavior,Active
+AND030,Android,Kotlin and Concurrency,ANR,Application Not Responding Detection and Prevention,Advanced,Explain ANR causes input dispatch timeouts and diagnostic techniques,Active
+AND031,Android,Kotlin and Concurrency,Java Memory Model,Java Memory Model Synchronization and Thread Safety,Expert,Explain visibility atomicity happens-before and synchronization,Active
+AND032,Android,Kotlin and Concurrency,Threading,ExecutorService Thread Pools and Work Stealing,Advanced,Explain thread pool execution scheduling and resource management,Active
+AND033,Android,Performance and Memory,Garbage Collection,Android Memory Management and Garbage Collection,Expert,Explain heap allocation garbage collection and memory pressure,Active
+AND034,Android,Performance and Memory,Memory Leaks,Memory Leaks LeakCanary and Object Retention,Advanced,Identify memory leaks retained references and lifecycle related leaks,Active
+AND035,Android,Performance and Memory,Rendering,Rendering Pipeline VSYNC and Frame Scheduling,Expert,Explain rendering pipeline frame production VSYNC and jank,Active
+AND036,Android,Performance and Memory,Startup,Application Startup Optimization and Baseline Profiles,Advanced,Explain cold warm startup profiling and baseline compilation,Active
+AND037,Android,Performance and Memory,Profiling,CPU GPU and Battery Performance Profiling,Advanced,Explain performance bottlenecks and profiling techniques,Active
+AND038,Android,Performance and Memory,Native Memory,Native Memory Heap Memory and Memory Mapping,Expert,Explain native allocations process address spaces and mmap,Active
+AND039,Android,Performance and Memory,Diagnostics,StrictMode and Performance Diagnostics,Intermediate,Explain StrictMode policies and Android performance diagnostics,Active
+AND040,Android,Architecture,Application Architecture,MVVM Clean Architecture and Separation of Concerns,Advanced,Compare architecture patterns and explain dependency boundaries,Active
+AND041,Android,Architecture,Dependency Injection,Hilt Dagger and Component Lifecycles,Advanced,Explain dependency graphs scopes component lifecycles and injection,Active
+AND042,Android,Architecture,Persistence,Offline First Architecture Room and Data Synchronization,Advanced,Design local persistence synchronization and conflict resolution,Active
+AND043,Android,Networking,HTTP,Retrofit OkHttp Interceptors and Connection Pooling,Advanced,Explain networking architecture interceptors connection reuse and timeouts,Active
+AND044,Android,Networking,Caching,Caching Strategies HTTP Caching and Cache Invalidation,Expert,Explain cache policies consistency invalidation and offline behavior,Active
+AND045,Android,Architecture,State Management,Repository Pattern State Management and Unidirectional Data Flow,Advanced,Explain data ownership state transitions and unidirectional data flow,Active
+AND046,Android,Security,Key Management,Android Keystore and Secure Storage,Advanced,Explain hardware backed keys encryption and secure credential storage,Active
+AND047,Android,Security,Distribution,APK AAB Signing and Play App Distribution,Advanced,Explain packaging signing verification and application distribution,Active
+AND048,Android,Build Systems,Optimization,ProGuard R8 Shrinking and Obfuscation,Advanced,Explain code shrinking resource optimization and obfuscation,Active
+AND049,Android,Testing,Automation,JUnit Mockito Espresso and UI Testing,Advanced,Explain unit integration and UI testing strategies,Active
+AND050,Android,Build Systems,Gradle,Gradle Build System Build Variants Flavors and Dependencies,Advanced,Explain Gradle configuration dependency resolution and build optimization,Active
