@@ -41,7 +41,7 @@ Most of these patterns move **complexity from the code into the infrastructure**
 
 ## 1. Monolith, 2-tier
 
-![2-tier Monolith architecture: clients → one monolith app (3 layers) → separate database](./images/2-tier-monolith.svg)
+![2-tier Monolith architecture: clients → one monolith app (3 layers) → separate database](./images/01-2-tier-monolith.svg)
 
 **What:** The whole application (UI rendering + business logic + data access) is **one deployable unit** running on a server. The database runs separately. So there are 2 tiers: **app server** and **database**.
 
@@ -69,6 +69,8 @@ Data access layer   (Repositories / DAO)
 
 ## 2. 3-tier: SPA + API
 
+![3-tier: client tier → API contract → API server → database](./images/02-3-tier-spa-api.svg)
+
 **What:** The UI is moved out of the server into its own tier — a **SPA (React/Angular) or a mobile app** — which talks to a backend **API**. Tiers: **Presentation (client) → Application (API server) → Data (DB)**.
 
 **Problem it solves:** One backend can now serve many clients (web, iOS, Android). Frontend and backend teams can work and deploy separately.
@@ -89,6 +91,8 @@ Data access layer   (Repositories / DAO)
 
 ## 3. Modular Monolith
 
+![Modular monolith: modules with public APIs inside one process, schema per module](./images/03-modular-monolith.svg)
+
 **What:** Still **one deployable unit**, but the code is split into **modules with strict boundaries** (e.g. `Orders`, `Payments`, `Users`). A module may only talk to another module through its **public interface**, never by reaching into its internal classes or tables.
 
 **Analogy:** One office building with separate departments. Departments communicate through the reception desk (public interface), not by walking into each other's filing cabinets.
@@ -107,6 +111,8 @@ Data access layer   (Repositories / DAO)
 ---
 
 ## 4. Microservices
+
+![Microservices behind an API Gateway, each with its own database](./images/04-microservices.svg)
 
 **What:** Modules become **independently deployable services**. Each service runs in its own process (often its own server/container), exposes its own API, and **owns its own database** ("database per service").
 
@@ -144,6 +150,8 @@ Client ──► API Gateway ──► Orders Service
 **Risks:** Can become a **single point of failure** (run multiple instances behind a load balancer) and a bottleneck. **Keep business logic out of the gateway.**
 
 ### 4b. Backend for Frontend (BFF)
+
+![Web BFF and Mobile BFF in front of shared services](./images/04b-backend-for-frontend.svg)
 **What:** A **separate backend layer per client type** — e.g. Web BFF, Mobile BFF. Each BFF calls the same downstream microservices but shapes the response for its client.
 
 **Why:** A web dashboard may need large, detailed payloads; a mobile screen needs small payloads, fewer round trips, and battery/network-friendly responses. One generic API serves both badly.
@@ -155,6 +163,8 @@ Client ──► API Gateway ──► Orders Service
 > **iOS link:** "If the iOS app makes 6 calls to render one screen, I'd propose a Mobile BFF endpoint that returns the screen's data in one response."
 
 ### 4c. Distributed Logging & Tracing (Observability)
+
+![Trace ID flowing through services into central logs, with a span waterfall](./images/04c-distributed-tracing.svg)
 **Problem:** One user request passes through many services. When it fails, which service broke?
 
 **Three pillars of observability:**
@@ -167,6 +177,8 @@ Client ──► API Gateway ──► Orders Service
 > **iOS link:** Send a request ID header from the app and log it with crash/error reports, so a mobile bug can be traced through the backend.
 
 ### 4d. Micro-frontends
+
+![App shell composing micro-frontends deployed by separate teams](./images/04d-micro-frontends.svg)
 **What:** Applying microservices thinking to the frontend — split the web app into pieces owned and **deployed independently** by different teams, composed at runtime (e.g. Webpack Module Federation) or build time.
 **Must have:** A **shared Design System** so the UI looks consistent.
 **Risks:** Inconsistent UX, duplicated dependencies, larger bundles.
@@ -175,6 +187,8 @@ Client ──► API Gateway ──► Orders Service
 ---
 
 ## 5. Event-Driven Architecture (EDA)
+
+![Orders publishes events to Kafka; consumers react independently](./images/05-event-driven.svg)
 
 **What:** Services communicate by **publishing events** — facts about something that already happened (`OrderPlaced`, `PaymentCompleted`) — to an **event broker** (Kafka, RabbitMQ, AWS SNS/SQS). Other services **subscribe** and react. The producer does not know or wait for the consumers.
 
@@ -229,6 +243,8 @@ Orders Service ──publishes──► [Kafka topic: orders]  "OrderPlaced {ord
 
 ## 6. Hexagonal, Onion, and Clean Architecture
 
+![Clean architecture rings and hexagonal ports and adapters](./images/06-hexagonal-onion-clean.svg)
+
 These three are **the same core idea** with different names and drawings. They describe how to structure the inside of **one** app or service.
 
 **Core idea — the Dependency Rule:** Business logic sits in the **centre** and knows nothing about frameworks, databases, UI or network. **Source-code dependencies point inward only.** The outside depends on the inside, never the reverse. This is achieved with **Dependency Inversion**: the core defines interfaces, the outer layers implement them.
@@ -264,6 +280,8 @@ class PlaceOrderUseCase {
 
 ## 7. CQRS (Command Query Responsibility Segregation)
 
+![CQRS: command side writes, projector syncs, query side reads](./images/07-cqrs.svg)
+
 **What:** Split the system into two sides:
 - **Command side (writes):** changes state (`PlaceOrder`, `CancelOrder`). Uses a model designed for **business rules and validation**.
 - **Query side (reads):** returns data, **no side effects**. Uses a model designed for **fast reading** (often denormalised, pre-joined).
@@ -289,6 +307,8 @@ Level 2: Write DB ──(events / replication)──► Read DB / Read Replica /
 ---
 
 ## 8. LLM Integration: Zero-Token Architecture (Rules-first, LLM as fallback)
+
+![Rules engine first, LLM fallback, validated rules loop back](./images/08-zero-token-llm.svg)
 
 **Goal:** Classify every order (e.g. "electronics / fragile / high-value") without paying LLM tokens for every single event.
 
@@ -316,6 +336,8 @@ OrderPlaced event (Kafka)
 ---
 
 ## 9. Agent Architecture (example: Claude Code)
+
+![Agent loop: build context, call model, permission check, run tools, repeat](./images/09-agent-loop.svg)
 
 **What:** An AI agent is basically a **`while` loop**:
 ```
@@ -346,6 +368,8 @@ while true:
 
 ## 10. Multi-agent: Supervisor Model
 
+![Supervisor agent delegating to research, coding and review sub-agents](./images/10-supervisor-multi-agent.svg)
+
 **What:** One **Supervisor agent** receives the task, breaks it down, and **delegates** to **specialised sub-agents** (Research agent, Coding agent, Review agent). Each sub-agent has a **narrow prompt, limited tools, and its own small context**, and returns a **summary** back to the supervisor.
 
 ```
@@ -368,6 +392,8 @@ while true:
 ---
 
 ## 11. Microkernel Architecture (Plug-in Architecture)
+
+![Plug-in architecture and monolithic vs microkernel OS kernels](./images/11-microkernel.svg)
 
 **What:** A **small, stable core system** that provides only the minimum features, plus **plug-ins** that add functionality. Plug-ins connect through a well-defined **plug-in contract** (interface) and a **registry** so the core can discover them.
 

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Event-Driven Architecture</title>
+  <defs><marker id="m334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+  <rect width="1200" height="760" fill="#ffffff"/>
+  <rect x="370" y="18" width="460" height="52" rx="12" fill="#1e3a5f"/>
+  <text x="600.0" y="53" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">Event-Driven Architecture</text>
+  <rect x="40" y="200" width="220" height="110" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="150.0" y="238.1" font-size="16" font-weight="700" fill="#14532d" text-anchor="middle">Orders Service</text>
+  <text x="150.0" y="258.6" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">writes order + outbox row</text>
+  <text x="150.0" y="277.6" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">in ONE DB transaction</text>
+  <polyline points="262,235 338,235" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <text x="300.0" y="226.0" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">publishes</text>
+  <polyline points="338,285 262,285" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <text x="300.0" y="276.0" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">consumes</text>
+  <rect x="340" y="130" width="330" height="330" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="505.0" y="157.3" font-size="18" font-weight="700" fill="#7c2d12" text-anchor="middle">Kafka (event broker)</text>
+  <text x="360.0" y="188.0" font-size="14" font-weight="700" fill="#7c2d12" text-anchor="start">topic: orders</text>
+  <text x="360.0" y="217.0" font-size="12.5" font-weight="700" fill="#7c2d12" text-anchor="start">P0</text>
+  <rect x="388" y="200" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="432" y="200" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="476" y="200" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="520" y="200" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="564" y="200" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="608" y="200" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="360.0" y="257.0" font-size="12.5" font-weight="700" fill="#7c2d12" text-anchor="start">P1</text>
+  <rect x="388" y="240" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="432" y="240" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="476" y="240" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="520" y="240" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="564" y="240" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="608" y="240" width="38" height="26" rx="4" fill="#ea580c" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="627.0" y="258.0" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">#42</text>
+  <text x="360.0" y="297.0" font-size="12.5" font-weight="700" fill="#7c2d12" text-anchor="start">P2</text>
+  <rect x="388" y="280" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="432" y="280" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="476" y="280" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="520" y="280" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="564" y="280" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="608" y="280" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="360.0" y="345.0" font-size="14" font-weight="700" fill="#7c2d12" text-anchor="start">topic: inventory</text>
+  <text x="360.0" y="375.0" font-size="12.5" font-weight="700" fill="#7c2d12" text-anchor="start">P0</text>
+  <rect x="388" y="358" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="432" y="358" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="476" y="358" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="520" y="358" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="564" y="358" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <rect x="608" y="358" width="38" height="26" rx="4" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="505.0" y="418.0" font-size="12" font-weight="600" fill="#7c2d12" text-anchor="middle">OrderPlaced {orderId: 42} → key = orderId</text>
+  <text x="505.0" y="436.0" font-size="12" font-weight="400" fill="#7c2d12" text-anchor="middle">same key → same partition → stays in order</text>
+  <rect x="780" y="120" width="210" height="70" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="885.0" y="147.6" font-size="16" font-weight="700" fill="#1e3a8a" text-anchor="middle">Inventory</text>
+  <text x="885.0" y="168.1" font-size="13" font-weight="400" fill="#1e3a8a" text-anchor="middle">reserve stock</text>
+  <polyline points="672,260 778,155" fill="none" stroke="#334155" stroke-width="1.8" marker-end="url(#m334155)"/>
+  <rect x="780" y="210" width="210" height="70" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="885.0" y="237.6" font-size="16" font-weight="700" fill="#1e3a8a" text-anchor="middle">Delivery</text>
+  <text x="885.0" y="258.1" font-size="13" font-weight="400" fill="#1e3a8a" text-anchor="middle">schedule shipment</text>
+  <polyline points="672,260 778,245" fill="none" stroke="#334155" stroke-width="1.8" marker-end="url(#m334155)"/>
+  <rect x="780" y="300" width="210" height="70" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="885.0" y="327.6" font-size="16" font-weight="700" fill="#1e3a8a" text-anchor="middle">Email</text>
+  <text x="885.0" y="348.1" font-size="13" font-weight="400" fill="#1e3a8a" text-anchor="middle">send confirmation</text>
+  <polyline points="672,260 778,335" fill="none" stroke="#334155" stroke-width="1.8" marker-end="url(#m334155)"/>
+  <rect x="780" y="390" width="210" height="70" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="885.0" y="417.6" font-size="16" font-weight="700" fill="#1e3a8a" text-anchor="middle">Analytics</text>
+  <text x="885.0" y="438.1" font-size="13" font-weight="400" fill="#1e3a8a" text-anchor="middle">record sale</text>
+  <polyline points="672,260 778,425" fill="none" stroke="#334155" stroke-width="1.8" marker-end="url(#m334155)"/>
+  <polyline points="990,155 1040,155 1040,100 560,100 560,128" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#m7c3aed)"/>
+  <text x="800.0" y="93.0" font-size="12.5" font-weight="600" fill="#7c3aed" text-anchor="middle">Inventory publishes StockReserved / OutOfStock</text>
+  <rect x="1010" y="180" width="160" height="230" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <text x="1090.0" y="204.8" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Consumers</text>
+  <text x="1090.0" y="224.6" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle">subscribe to the</text>
+  <text x="1090.0" y="242.6" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle">topic; producer</text>
+  <text x="1090.0" y="260.6" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle">doesn't know</text>
+  <text x="1090.0" y="278.6" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle">or wait for them.</text>
+  <text x="1090.0" y="314.6" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle">Add a new one</text>
+  <text x="1090.0" y="332.6" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle">without touching</text>
+  <text x="1090.0" y="350.6" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle">Orders Service.</text>
+  <polyline points="885,452 885,498" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#mdc2626)"/>
+  <text x="895.0" y="480.0" font-size="12" font-weight="600" fill="#dc2626" text-anchor="start">after N retries</text>
+  <rect x="780" y="500" width="210" height="70" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="885.0" y="527.2" font-size="15" font-weight="700" fill="#7f1d1d" text-anchor="middle">Dead Letter Queue</text>
+  <text x="885.0" y="547.5" font-size="13" font-weight="400" fill="#7f1d1d" text-anchor="middle">events that keep failing</text>
+  <rect x="40" y="500" width="330" height="150" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="205.0" y="548.2" font-size="15" font-weight="700" fill="#7f1d1d" text-anchor="middle">Without events (sync chain)</text>
+  <text x="205.0" y="568.5" font-size="13" font-weight="400" fill="#7f1d1d" text-anchor="middle">Orders → Inventory → Delivery → Email</text>
+  <text x="205.0" y="587.5" font-size="13" font-weight="400" fill="#7f1d1d" text-anchor="middle">If Email is down, the whole</text>
+  <text x="205.0" y="606.5" font-size="13" font-weight="400" fill="#7f1d1d" text-anchor="middle">order request fails ✗</text>
+  <rect x="400" y="500" width="330" height="150" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="565.0" y="548.2" font-size="15" font-weight="700" fill="#14532d" text-anchor="middle">With events</text>
+  <text x="565.0" y="568.5" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">Orders publishes once and returns</text>
+  <text x="565.0" y="587.5" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">Email down? The event waits in</text>
+  <text x="565.0" y="606.5" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">Kafka; Email catches up later ✓</text>
+  <rect x="30" y="704" width="1140" height="42" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="600.0" y="730.5" font-size="14" fill="#334155" text-anchor="middle"><tspan font-weight="700">Key idea: </tspan>eventual consistency · at-least-once delivery ⇒ idempotent consumers · Outbox avoids dual writes.</text>
+</svg>

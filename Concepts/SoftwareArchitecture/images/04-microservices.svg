@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Microservices + API Gateway</title>
+  <defs><marker id="m334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+  <rect width="1200" height="750" fill="#ffffff"/>
+  <rect x="354" y="18" width="491" height="52" rx="12" fill="#1e3a5f"/>
+  <text x="600.0" y="53" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">Microservices + API Gateway</text>
+  <rect x="40" y="200" width="180" height="300" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <text x="130.0" y="192.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Clients</text>
+  <rect x="60" y="225" width="140" height="65" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="130.0" y="259.6" font-size="16" font-weight="700" fill="#1e3a8a" text-anchor="middle">Web App</text>
+  <rect x="60" y="313" width="140" height="65" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="130.0" y="347.6" font-size="16" font-weight="700" fill="#1e3a8a" text-anchor="middle">iOS App</text>
+  <rect x="60" y="401" width="140" height="65" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="130.0" y="435.6" font-size="16" font-weight="700" fill="#1e3a8a" text-anchor="middle">Android App</text>
+  <polyline points="222,350 288,350" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <text x="255.0" y="340.0" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">HTTPS</text>
+  <rect x="290" y="150" width="240" height="400" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="304.0" y="258.1" font-size="19" font-weight="700" fill="#7c2d12" text-anchor="start">API Gateway</text>
+  <text x="304.0" y="279.1" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="start">single entry point</text>
+  <text x="304.0" y="317.1" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="start">• Routing</text>
+  <text x="304.0" y="336.1" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="start">• Authentication</text>
+  <text x="304.0" y="355.1" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="start">• Rate limiting</text>
+  <text x="304.0" y="374.1" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="start">• TLS termination</text>
+  <text x="304.0" y="393.1" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="start">• Logging / tracing</text>
+  <text x="304.0" y="431.1" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="start">No business logic here.</text>
+  <text x="304.0" y="450.1" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="start">Run several instances.</text>
+  <rect x="620" y="110" width="260" height="130" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="750.0" y="148.6" font-size="16" font-weight="700" fill="#14532d" text-anchor="middle">Orders Service</text>
+  <text x="750.0" y="169.1" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">own process / container</text>
+  <text x="750.0" y="188.1" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">own deploy pipeline</text>
+  <text x="750.0" y="207.1" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">own database</text>
+  <polyline points="532,350 618,175" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <path d="M975.0,131 v88 a75.0,11 0 0 0 150,0 v-88" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <ellipse cx="1050" cy="131" rx="75.0" ry="11" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="1050.0" y="179.2" font-size="15" font-weight="700" fill="#4c1d95" text-anchor="middle">Orders DB</text>
+  <text x="1050.0" y="199.1" font-size="12.5" font-weight="400" fill="#4c1d95" text-anchor="middle">owned by 1 service</text>
+  <polyline points="882,175 973,175" fill="none" stroke="#334155" stroke-width="2.2" marker-start="url(#m334155)" marker-end="url(#m334155)"/>
+  <rect x="620" y="290" width="260" height="130" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="750.0" y="328.6" font-size="16" font-weight="700" fill="#14532d" text-anchor="middle">Payments Service</text>
+  <text x="750.0" y="349.1" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">own process / container</text>
+  <text x="750.0" y="368.1" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">own deploy pipeline</text>
+  <text x="750.0" y="387.1" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">own database</text>
+  <polyline points="532,350 618,355" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <path d="M975.0,311 v88 a75.0,11 0 0 0 150,0 v-88" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <ellipse cx="1050" cy="311" rx="75.0" ry="11" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="1050.0" y="359.2" font-size="15" font-weight="700" fill="#4c1d95" text-anchor="middle">Payments DB</text>
+  <text x="1050.0" y="379.1" font-size="12.5" font-weight="400" fill="#4c1d95" text-anchor="middle">owned by 1 service</text>
+  <polyline points="882,355 973,355" fill="none" stroke="#334155" stroke-width="2.2" marker-start="url(#m334155)" marker-end="url(#m334155)"/>
+  <rect x="620" y="470" width="260" height="130" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="750.0" y="508.6" font-size="16" font-weight="700" fill="#14532d" text-anchor="middle">Users Service</text>
+  <text x="750.0" y="529.0" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">own process / container</text>
+  <text x="750.0" y="548.0" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">own deploy pipeline</text>
+  <text x="750.0" y="567.0" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">own database</text>
+  <polyline points="532,350 618,535" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <path d="M975.0,491 v88 a75.0,11 0 0 0 150,0 v-88" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <ellipse cx="1050" cy="491" rx="75.0" ry="11" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="1050.0" y="539.2" font-size="15" font-weight="700" fill="#4c1d95" text-anchor="middle">Users DB</text>
+  <text x="1050.0" y="559.1" font-size="12.5" font-weight="400" fill="#4c1d95" text-anchor="middle">owned by 1 service</text>
+  <polyline points="882,535 973,535" fill="none" stroke="#334155" stroke-width="2.2" marker-start="url(#m334155)" marker-end="url(#m334155)"/>
+  <polyline points="750,242 750,288" fill="none" stroke="#334155" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#m334155)"/>
+  <text x="762.0" y="270.0" font-size="12" font-weight="600" fill="#334155" text-anchor="start">REST / gRPC + timeouts</text>
+  <rect x="40" y="620" width="1120" height="50" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <text x="600.0" y="647.4" font-size="14" font-weight="400" fill="#0f172a" text-anchor="middle">Platform you must now run:  CI/CD per service  ·  containers + Kubernetes  ·  service discovery  ·  circuit breakers  ·  central logs &amp; tracing</text>
+  <rect x="30" y="694" width="1140" height="42" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="600.0" y="720.5" font-size="14" fill="#334155" text-anchor="middle"><tspan font-weight="700">Key idea: </tspan>each service owns its data (no shared DB). Cross-service workflows use Sagas, not one ACID transaction.</text>
+</svg>

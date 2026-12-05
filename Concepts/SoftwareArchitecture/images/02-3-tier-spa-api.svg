@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>3-Tier Architecture: SPA / App + API</title>
+  <defs><marker id="m334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+  <rect width="1200" height="610" fill="#ffffff"/>
+  <rect x="284" y="18" width="632" height="52" rx="12" fill="#1e3a5f"/>
+  <text x="600.0" y="53" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">3-Tier Architecture: SPA / App + API</text>
+  <text x="160.0" y="112.0" font-size="15" font-weight="700" fill="#1e3a8a" text-anchor="middle">Tier 1 – Presentation (Client)</text>
+  <text x="470.0" y="112.0" font-size="15" font-weight="700" fill="#7c2d12" text-anchor="middle">API Contract</text>
+  <text x="800.0" y="112.0" font-size="15" font-weight="700" fill="#0c4a6e" text-anchor="middle">Tier 2 – Application (API)</text>
+  <text x="1085.0" y="112.0" font-size="15" font-weight="700" fill="#4c1d95" text-anchor="middle">Tier 3 – Data</text>
+  <rect x="40" y="125" width="240" height="330" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <rect x="60" y="150" width="200" height="80" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="160.0" y="182.6" font-size="16" font-weight="700" fill="#1e3a8a" text-anchor="middle">Web SPA</text>
+  <text x="160.0" y="203.1" font-size="13" font-weight="400" fill="#1e3a8a" text-anchor="middle">React / Angular in browser</text>
+  <rect x="60" y="245" width="200" height="80" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="160.0" y="277.6" font-size="16" font-weight="700" fill="#1e3a8a" text-anchor="middle">iOS App</text>
+  <text x="160.0" y="298.1" font-size="13" font-weight="400" fill="#1e3a8a" text-anchor="middle">SwiftUI / UIKit</text>
+  <rect x="60" y="340" width="200" height="80" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="160.0" y="372.6" font-size="16" font-weight="700" fill="#1e3a8a" text-anchor="middle">Android App</text>
+  <text x="160.0" y="393.1" font-size="13" font-weight="400" fill="#1e3a8a" text-anchor="middle">Kotlin / Compose</text>
+  <polyline points="282,290 347,290" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <text x="314.5" y="280.0" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">HTTPS</text>
+  <text x="315.0" y="310.0" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">JSON</text>
+  <rect x="350" y="175" width="240" height="230" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="470.0" y="235.1" font-size="16" font-weight="700" fill="#7c2d12" text-anchor="middle">API (the contract)</text>
+  <text x="470.0" y="255.6" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="middle">REST: default for clients</text>
+  <text x="470.0" y="274.6" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="middle">GraphQL: many client shapes</text>
+  <text x="470.0" y="293.6" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="middle">gRPC: service-to-service</text>
+  <text x="470.0" y="331.6" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="middle">Version it carefully: old</text>
+  <text x="470.0" y="350.6" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="middle">app versions stay installed</text>
+  <polyline points="592,290 647,290" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <rect x="650" y="125" width="300" height="330" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <rect x="670" y="155" width="260" height="75" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="800.0" y="185.1" font-size="16" font-weight="700" fill="#0c4a6e" text-anchor="middle">Controllers</text>
+  <text x="800.0" y="205.6" font-size="13" font-weight="400" fill="#0c4a6e" text-anchor="middle">REST endpoints, return JSON</text>
+  <rect x="670" y="250" width="260" height="75" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="800.0" y="280.1" font-size="16" font-weight="700" fill="#0c4a6e" text-anchor="middle">Services</text>
+  <text x="800.0" y="300.6" font-size="13" font-weight="400" fill="#0c4a6e" text-anchor="middle">business logic</text>
+  <rect x="670" y="345" width="260" height="75" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <text x="800.0" y="375.1" font-size="16" font-weight="700" fill="#0c4a6e" text-anchor="middle">Repositories</text>
+  <text x="800.0" y="395.6" font-size="13" font-weight="400" fill="#0c4a6e" text-anchor="middle">data access (JPA / JDBC)</text>
+  <polyline points="952,290 1007,290" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <text x="979.5" y="280.0" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">SQL</text>
+  <path d="M1010.0,226 v128 a75.0,11 0 0 0 150,0 v-128" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <ellipse cx="1085" cy="226" rx="75.0" ry="11" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="1085.0" y="294.2" font-size="15" font-weight="700" fill="#4c1d95" text-anchor="middle">Database</text>
+  <text x="1085.0" y="314.1" font-size="12.5" font-weight="400" fill="#4c1d95" text-anchor="middle">PostgreSQL / MySQL</text>
+  <text x="160.0" y="485.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" font-style="italic">Ships via App Store / CDN</text>
+  <text x="470.0" y="485.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" font-style="italic">Documented, versioned</text>
+  <text x="800.0" y="485.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" font-style="italic">Runs on servers / containers</text>
+  <text x="1085.0" y="485.0" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" font-style="italic">Separate DB server</text>
+  <rect x="30" y="554" width="1140" height="42" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="600.0" y="580.5" font-size="14" fill="#334155" text-anchor="middle"><tspan font-weight="700">Key idea: </tspan>the UI moves out of the server into its own tier. One backend serves web, iOS and Android via one API.</text>
+</svg>

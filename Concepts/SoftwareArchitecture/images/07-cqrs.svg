@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>CQRS: Command Query Responsibility Segregation</title>
+  <defs><marker id="m334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="mea580c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
+  <rect width="1200" height="640" fill="#ffffff"/>
+  <rect x="206" y="18" width="788" height="52" rx="12" fill="#1e3a5f"/>
+  <text x="600.0" y="53" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">CQRS: Command Query Responsibility Segregation</text>
+  <rect x="40" y="260" width="170" height="100" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="125.0" y="302.6" font-size="16" font-weight="700" fill="#1e3a8a" text-anchor="middle">Client</text>
+  <text x="125.0" y="323.1" font-size="13" font-weight="400" fill="#1e3a8a" text-anchor="middle">web / iOS app</text>
+  <text x="320.0" y="122.0" font-size="15" font-weight="700" fill="#14532d" text-anchor="start">WRITE SIDE (commands)</text>
+  <text x="320.0" y="410.0" font-size="15" font-weight="700" fill="#1e3a8a" text-anchor="start">READ SIDE (queries)</text>
+  <rect x="320" y="135" width="250" height="110" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="445.0" y="163.6" font-size="16" font-weight="700" fill="#14532d" text-anchor="middle">Command Handler</text>
+  <text x="445.0" y="184.1" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">validates + applies</text>
+  <text x="445.0" y="203.1" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">business rules</text>
+  <text x="445.0" y="222.1" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">returns OK / id only</text>
+  <rect x="320" y="420" width="250" height="110" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="445.0" y="448.6" font-size="16" font-weight="700" fill="#1e3a8a" text-anchor="middle">Query Handler</text>
+  <text x="445.0" y="469.1" font-size="13" font-weight="400" fill="#1e3a8a" text-anchor="middle">reads only,</text>
+  <text x="445.0" y="488.1" font-size="13" font-weight="400" fill="#1e3a8a" text-anchor="middle">no side effects</text>
+  <text x="445.0" y="507.1" font-size="13" font-weight="400" fill="#1e3a8a" text-anchor="middle">returns DTOs</text>
+  <path d="M635.0,146 v88 a95.0,11 0 0 0 190,0 v-88" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <ellipse cx="730" cy="146" rx="95.0" ry="11" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="730.0" y="194.2" font-size="15" font-weight="700" fill="#4c1d95" text-anchor="middle">Write DB</text>
+  <text x="730.0" y="214.1" font-size="12.5" font-weight="400" fill="#4c1d95" text-anchor="middle">normalised, consistent</text>
+  <path d="M635.0,431 v88 a95.0,11 0 0 0 190,0 v-88" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <ellipse cx="730" cy="431" rx="95.0" ry="11" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="730.0" y="479.2" font-size="15" font-weight="700" fill="#4c1d95" text-anchor="middle">Read DB / View</text>
+  <text x="730.0" y="499.1" font-size="12.5" font-weight="400" fill="#4c1d95" text-anchor="middle">denormalised, fast</text>
+  <polyline points="212,285 318,190" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <text x="258.0" y="212.0" font-size="12" font-weight="600" fill="#334155" text-anchor="end">command:</text>
+  <text x="258.0" y="227.0" font-size="12" font-weight="600" fill="#334155" text-anchor="end">PlaceOrder</text>
+  <polyline points="212,335 318,475" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <text x="250.0" y="420.0" font-size="12" font-weight="600" fill="#334155" text-anchor="end">query:</text>
+  <text x="250.0" y="435.0" font-size="12" font-weight="600" fill="#334155" text-anchor="end">GetOrderHistory</text>
+  <polyline points="572,190 633,190" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <polyline points="572,475 633,475" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <rect x="930" y="275" width="230" height="100" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="1045.0" y="308.1" font-size="16" font-weight="700" fill="#7c2d12" text-anchor="middle">Projector / Sync</text>
+  <text x="1045.0" y="328.6" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="middle">events or replication</text>
+  <text x="1045.0" y="347.6" font-size="13" font-weight="400" fill="#7c2d12" text-anchor="middle">updates read model</text>
+  <polyline points="827,190 1045,190 1045,273" fill="none" stroke="#ea580c" stroke-width="2.2" marker-end="url(#mea580c)"/>
+  <polyline points="1045,377 1045,475 827,475" fill="none" stroke="#ea580c" stroke-width="2.2" marker-end="url(#mea580c)"/>
+  <text x="1045.0" y="505.0" font-size="12.5" font-weight="600" fill="#ea580c" text-anchor="middle" font-style="italic">eventually consistent (ms – seconds)</text>
+  <rect x="30" y="584" width="1140" height="42" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="600.0" y="610.5" font-size="14" fill="#334155" text-anchor="middle"><tspan font-weight="700">Key idea: </tspan>Level 1 = same DB, separate models · Level 2 = separate read store (shown) · Event Sourcing is optional.</text>
+</svg>

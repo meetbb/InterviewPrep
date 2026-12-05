@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Hexagonal, Onion &amp; Clean Architecture</title>
+  <defs><marker id="m334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <rect x="276" y="18" width="647" height="52" rx="12" fill="#1e3a5f"/>
+  <text x="600.0" y="53" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">Hexagonal, Onion &amp; Clean Architecture</text>
+  <text x="280.0" y="110.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Clean / Onion: concentric rings</text>
+  <text x="880.0" y="110.0" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">Hexagonal: Ports &amp; Adapters</text>
+  <circle cx="280" cy="385" r="245" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <text x="280.0" y="164.0" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Frameworks &amp; Drivers</text>
+  <text x="280.0" y="182.0" font-size="12" font-weight="400" fill="#0f172a" text-anchor="middle">DB · Web · UI · Network</text>
+  <circle cx="280" cy="385" r="180" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+  <text x="280.0" y="229.0" font-size="15" font-weight="700" fill="#713f12" text-anchor="middle">Interface Adapters</text>
+  <text x="280.0" y="247.0" font-size="12" font-weight="400" fill="#713f12" text-anchor="middle">Controllers · Presenters · Gateways</text>
+  <circle cx="280" cy="385" r="118" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="280.0" y="291.0" font-size="15" font-weight="700" fill="#14532d" text-anchor="middle">Use Cases</text>
+  <text x="280.0" y="309.0" font-size="12" font-weight="400" fill="#14532d" text-anchor="middle">app-specific rules</text>
+  <circle cx="280" cy="385" r="60" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="280.0" y="381.0" font-size="15" font-weight="700" fill="#1e3a8a" text-anchor="middle">Entities</text>
+  <text x="280.0" y="399.0" font-size="10.5" font-weight="400" fill="#1e3a8a" text-anchor="middle">core business rules</text>
+  <polyline points="50,445 222,410" fill="none" stroke="#dc2626" stroke-width="3" marker-end="url(#mdc2626)"/>
+  <text x="110.0" y="477.0" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle">dependencies</text>
+  <text x="110.0" y="493.0" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle">point inward</text>
+  <polygon points="730.0,385.0 805.0,255.1 955.0,255.1 1030.0,385.0 955.0,514.9 805.0,514.9" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="880.0" y="373.0" font-size="17" font-weight="700" fill="#14532d" text-anchor="middle">Application Core</text>
+  <text x="880.0" y="393.0" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">use cases + domain</text>
+  <text x="880.0" y="413.0" font-size="13" font-weight="400" fill="#14532d" text-anchor="middle">no framework imports</text>
+  <rect x="745.5" y="309" width="44" height="22" rx="4" fill="#14532d" stroke="#14532d" stroke-width="1"/>
+  <text x="767.5" y="324.5" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">port</text>
+  <rect x="745.5" y="439" width="44" height="22" rx="4" fill="#14532d" stroke="#14532d" stroke-width="1"/>
+  <text x="767.5" y="454.5" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">port</text>
+  <rect x="970.5" y="309" width="44" height="22" rx="4" fill="#14532d" stroke="#14532d" stroke-width="1"/>
+  <text x="992.5" y="324.5" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">port</text>
+  <rect x="970.5" y="439" width="44" height="22" rx="4" fill="#14532d" stroke="#14532d" stroke-width="1"/>
+  <text x="992.5" y="454.5" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">port</text>
+  <text x="630.0" y="270.0" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">Driving adapters</text>
+  <text x="630.0" y="286.0" font-size="12" font-weight="400" fill="#1e3a8a" text-anchor="middle">(call the core)</text>
+  <rect x="555" y="300" width="150" height="50" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="630.0" y="326.4" font-size="14" font-weight="700" fill="#1e3a8a" text-anchor="middle">REST Controller</text>
+  <polyline points="707,325 744,320" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <rect x="555" y="435" width="150" height="50" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="630.0" y="461.4" font-size="14" font-weight="700" fill="#1e3a8a" text-anchor="middle">Unit Tests</text>
+  <polyline points="707,460 744,465" fill="none" stroke="#334155" stroke-width="2.2" marker-end="url(#m334155)"/>
+  <text x="1110.0" y="270.0" font-size="13" font-weight="700" fill="#4c1d95" text-anchor="middle">Driven adapters</text>
+  <text x="1110.0" y="286.0" font-size="12" font-weight="400" fill="#4c1d95" text-anchor="middle">(implement ports)</text>
+  <rect x="1040" y="300" width="140" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="1110.0" y="326.4" font-size="14" font-weight="700" fill="#4c1d95" text-anchor="middle">JPA Repository</text>
+  <polyline points="1038,325 1015,320" fill="none" stroke="#334155" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#m334155)"/>
+  <rect x="1040" y="435" width="140" height="50" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="1110.0" y="461.4" font-size="14" font-weight="700" fill="#4c1d95" text-anchor="middle">Payment API</text>
+  <polyline points="1038,460 1015,465" fill="none" stroke="#334155" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#m334155)"/>
+  <text x="880.0" y="575.0" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">All arrows point toward the core = the dependency rule</text>
+  <rect x="560" y="590" width="620" height="62" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <text x="870.0" y="613.0" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">Port:  interface OrderRepository  /  protocol ProfileRepository</text>
+  <text x="870.0" y="632.0" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">Adapter:  JpaOrderRepository  /  RemoteProfileRepository (URLSession)</text>
+  <rect x="30" y="664" width="1140" height="42" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="600.0" y="690.5" font-size="14" fill="#334155" text-anchor="middle"><tspan font-weight="700">Key idea: </tspan>all three are one idea: business logic in the centre, frameworks at the edge, dependencies point inward.</text>
+</svg>
