@@ -1,0 +1,46 @@
+Concept_ID,Technology,Category,Subcategory,Concept,Difficulty,Learning_Objective,Status
+REA001,ReactJS,Fundamentals,Core Model,React Mental Model and Declarative UI,Beginner,Explain why React exists and how UI is a function of state,Active
+REA002,ReactJS,Fundamentals,JSX,JSX and Component Basics,Beginner,Explain how JSX compiles to JavaScript and how components compose,Active
+REA003,ReactJS,Fundamentals,Props,Props and One-Way Data Flow,Beginner,Explain how data flows down and events flow up between components,Active
+REA004,ReactJS,Fundamentals,Rendering,Conditional Rendering and Lists with Keys,Beginner,Explain list rendering and why stable keys matter,Active
+REA005,ReactJS,Fundamentals,Events,Event Handling and Forms,Beginner,Explain synthetic events and controlled versus uncontrolled inputs,Active
+REA006,ReactJS,Language Prerequisites,JavaScript,Modern JavaScript for React (ES6+),Beginner,Use destructuring spread modules arrow functions and array methods,Active
+REA007,ReactJS,Language Prerequisites,JavaScript,Asynchronous JavaScript (Promises async/await Fetch),Intermediate,Explain the event loop and compare to Java futures and Kafka consumers,Active
+REA008,ReactJS,Language Prerequisites,TypeScript,TypeScript with React,Intermediate,Type props state and API responses and map to Java type safety,Active
+REA009,ReactJS,Hooks,State,useState and State Updates,Beginner,Explain state immutability batching and functional updates,Active
+REA010,ReactJS,Hooks,Effects,useEffect and Side Effects,Intermediate,Explain effect lifecycle dependency array and cleanup,Active
+REA011,ReactJS,Hooks,Effects,Common useEffect Pitfalls,Advanced,Diagnose stale closures infinite loops and missing dependencies,Active
+REA012,ReactJS,Hooks,Refs,useRef and DOM Access,Intermediate,Explain refs versus state and when to use them,Active
+REA013,ReactJS,Hooks,Performance,useMemo useCallback and React.memo,Advanced,Explain memoization costs and when optimization is justified,Active
+REA014,ReactJS,Hooks,State,useReducer and Complex State,Intermediate,Model state transitions with reducers and compare to event sourcing,Active
+REA015,ReactJS,Hooks,Reuse,Custom Hooks,Intermediate,Extract reusable stateful logic and explain Rules of Hooks,Active
+REA016,ReactJS,Internals,Rendering,Virtual DOM and Reconciliation,Advanced,Explain diffing algorithm and why keys affect reconciliation,Active
+REA017,ReactJS,Internals,Rendering,Render and Commit Phases,Advanced,Explain when components re-render and what triggers it,Active
+REA018,ReactJS,Internals,Architecture,React Fiber and Concurrent Rendering,Advanced,Explain time slicing transitions and Suspense at high level,Active
+REA019,ReactJS,Internals,Lifecycle,Component Lifecycle and StrictMode,Intermediate,Explain mount update unmount and double invocation in development,Active
+REA020,ReactJS,State Management,Sharing State,Lifting State Up and Prop Drilling,Intermediate,Decide where state should live and avoid prop drilling,Active
+REA021,ReactJS,State Management,Context,Context API,Intermediate,Explain Context use cases and re-render implications,Active
+REA022,ReactJS,State Management,Libraries,Redux Toolkit and Global State,Advanced,Explain store actions reducers and when global state is warranted,Active
+REA023,ReactJS,State Management,Libraries,Lightweight State Libraries (Zustand Jotai),Intermediate,Compare lightweight stores with Redux and Context,Active
+REA024,ReactJS,Data Fetching,Server State,Fetching Data from REST APIs,Intermediate,Integrate with Spring Boot APIs handling loading error and empty states,Active
+REA025,ReactJS,Data Fetching,Server State,TanStack Query (React Query),Advanced,Explain caching refetching invalidation and server versus client state,Active
+REA026,ReactJS,Data Fetching,Integration,CORS and API Integration with Spring Boot,Intermediate,Diagnose CORS errors and configure Spring Boot correctly,Active
+REA027,ReactJS,Data Fetching,Integration,API Error Handling and Retry Strategies,Advanced,Design resilient UI behavior for failed or slow backend calls,Active
+REA028,ReactJS,Routing,Navigation,React Router and Client-Side Routing,Intermediate,Explain nested routes dynamic params and protected routes,Active
+REA029,ReactJS,Security,Authentication,Authentication in React (JWT OAuth2 OIDC),Advanced,Explain token storage options and integration with Spring Security,Active
+REA030,ReactJS,Security,Web Security,XSS CSRF and Frontend Security,Advanced,Explain how React mitigates XSS and where risks remain,Active
+REA031,ReactJS,Forms,Validation,Form Handling and Validation (React Hook Form),Intermediate,Implement validation and align with backend validation rules,Active
+REA032,ReactJS,Performance,Optimization,Code Splitting and Lazy Loading,Advanced,Explain React.lazy Suspense and bundle size reduction,Active
+REA033,ReactJS,Performance,Optimization,List Virtualization and Rendering Performance,Advanced,Profile slow renders and fix with virtualization and memoization,Active
+REA034,ReactJS,Rendering Strategies,SSR,CSR SSR SSG and Next.js Overview,Advanced,Compare rendering strategies and explain SEO and performance trade-offs,Active
+REA035,ReactJS,Rendering Strategies,Server Components,React Server Components,Advanced,Explain server versus client components at high level,Active
+REA036,ReactJS,Architecture,Project Design,Project Structure and Component Design,Intermediate,Organize features and apply container presentational and composition patterns,Active
+REA037,ReactJS,Architecture,Error Handling,Error Boundaries,Intermediate,Explain what error boundaries catch and their limits,Active
+REA038,ReactJS,Architecture,Low Level Design,Frontend Low Level Design for Full Stack Systems,Advanced,Design component state and API layers for a feature end to end,Active
+REA039,ReactJS,Tooling,Build,Vite Webpack and Build Tooling,Intermediate,Explain bundling transpilation and environment configuration,Active
+REA040,ReactJS,Tooling,Package Management,npm package.json and Dependency Management,Beginner,Compare to Maven and Gradle and explain lockfiles and scripts,Active
+REA041,ReactJS,Testing,Unit Testing,Testing with Jest and React Testing Library,Intermediate,Write component tests focused on user behavior,Active
+REA042,ReactJS,Testing,End to End,End-to-End Testing (Cypress Playwright),Intermediate,Explain E2E strategy and its place in the testing pyramid,Active
+REA043,ReactJS,DevOps,Deployment,Containerizing and Deploying React Apps,Intermediate,Serve React with Nginx in Docker and deploy to Kubernetes and AWS,Active
+REA044,ReactJS,Accessibility,Web Accessibility,Accessibility and Semantic HTML,Intermediate,Explain ARIA keyboard navigation and accessible component basics,Active
+REA045,ReactJS,AI Assisted Development,Workflow,Reviewing AI-Generated React Code,Intermediate,Spot common AI mistakes in hooks state and effects during code review,Active
