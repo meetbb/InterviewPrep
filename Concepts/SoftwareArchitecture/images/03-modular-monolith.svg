@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="770" viewBox="0 0 1200 770" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Modular Monolith</title>
+  <defs><marker id="m16a34a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="m334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="mdc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+  <rect width="1200" height="770" fill="#ffffff"/>
+  <rect x="440" y="18" width="320" height="52" rx="12" fill="#1e3a5f"/>
+  <text x="600.0" y="53" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">Modular Monolith</text>
+  <rect x="40" y="95" width="1120" height="420" rx="16" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+  <text x="600.0" y="122.0" font-size="17" font-weight="700" fill="#0c4a6e" text-anchor="middle">One deployable app — a single process (e.g. one Spring Boot JAR)</text>
+  <text x="70.0" y="187.0" font-size="14" font-weight="700" fill="#134e4a" text-anchor="start">Shared</text>
+  <text x="70.0" y="205.0" font-size="14" font-weight="700" fill="#134e4a" text-anchor="start">services</text>
+  <rect x="200" y="140" width="260" height="70" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+  <text x="330.0" y="167.6" font-size="16" font-weight="700" fill="#134e4a" text-anchor="middle">Auth Service</text>
+  <text x="330.0" y="188.1" font-size="13" font-weight="400" fill="#134e4a" text-anchor="middle">used by every module</text>
+  <rect x="510" y="140" width="260" height="70" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+  <text x="640.0" y="167.6" font-size="16" font-weight="700" fill="#134e4a" text-anchor="middle">Email Service</text>
+  <text x="640.0" y="188.1" font-size="13" font-weight="400" fill="#134e4a" text-anchor="middle">used by every module</text>
+  <rect x="820" y="140" width="260" height="70" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="2"/>
+  <text x="950.0" y="167.6" font-size="16" font-weight="700" fill="#134e4a" text-anchor="middle">Analytics Service</text>
+  <text x="950.0" y="188.1" font-size="13" font-weight="400" fill="#134e4a" text-anchor="middle">used by every module</text>
+  <rect x="80" y="245" width="280" height="245" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="220.0" y="273.0" font-size="17" font-weight="700" fill="#1e3a8a" text-anchor="middle">Orders module</text>
+  <rect x="100" y="287" width="240" height="36" rx="6" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
+  <text x="220.0" y="311.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Public API: OrderApi</text>
+  <text x="220.0" y="353.0" font-size="14" font-weight="400" fill="#1e3a8a" text-anchor="middle">Controllers</text>
+  <text x="220.0" y="375.0" font-size="14" font-weight="400" fill="#1e3a8a" text-anchor="middle">Services</text>
+  <text x="220.0" y="397.0" font-size="14" font-weight="400" fill="#1e3a8a" text-anchor="middle">Repositories</text>
+  <text x="220.0" y="430.0" font-size="12.5" font-weight="400" fill="#1e3a8a" text-anchor="middle" font-style="italic">(internal — hidden from</text>
+  <text x="220.0" y="447.0" font-size="12.5" font-weight="400" fill="#1e3a8a" text-anchor="middle" font-style="italic">other modules)</text>
+  <rect x="460" y="245" width="280" height="245" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="600.0" y="273.0" font-size="17" font-weight="700" fill="#14532d" text-anchor="middle">Payments module</text>
+  <rect x="480" y="287" width="240" height="36" rx="6" fill="#16a34a" stroke="#16a34a" stroke-width="2"/>
+  <text x="600.0" y="311.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Public API: PaymentApi</text>
+  <text x="600.0" y="353.0" font-size="14" font-weight="400" fill="#14532d" text-anchor="middle">Controllers</text>
+  <text x="600.0" y="375.0" font-size="14" font-weight="400" fill="#14532d" text-anchor="middle">Services</text>
+  <text x="600.0" y="397.0" font-size="14" font-weight="400" fill="#14532d" text-anchor="middle">Repositories</text>
+  <text x="600.0" y="430.0" font-size="12.5" font-weight="400" fill="#14532d" text-anchor="middle" font-style="italic">(internal — hidden from</text>
+  <text x="600.0" y="447.0" font-size="12.5" font-weight="400" fill="#14532d" text-anchor="middle" font-style="italic">other modules)</text>
+  <rect x="840" y="245" width="280" height="245" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+  <text x="980.0" y="273.0" font-size="17" font-weight="700" fill="#713f12" text-anchor="middle">Users module</text>
+  <rect x="860" y="287" width="240" height="36" rx="6" fill="#ca8a04" stroke="#ca8a04" stroke-width="2"/>
+  <text x="980.0" y="311.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Public API: UserApi</text>
+  <text x="980.0" y="353.0" font-size="14" font-weight="400" fill="#713f12" text-anchor="middle">Controllers</text>
+  <text x="980.0" y="375.0" font-size="14" font-weight="400" fill="#713f12" text-anchor="middle">Services</text>
+  <text x="980.0" y="397.0" font-size="14" font-weight="400" fill="#713f12" text-anchor="middle">Repositories</text>
+  <text x="980.0" y="430.0" font-size="12.5" font-weight="400" fill="#713f12" text-anchor="middle" font-style="italic">(internal — hidden from</text>
+  <text x="980.0" y="447.0" font-size="12.5" font-weight="400" fill="#713f12" text-anchor="middle" font-style="italic">other modules)</text>
+  <polyline points="362,305 458,305" fill="none" stroke="#16a34a" stroke-width="2.2" marker-end="url(#m16a34a)"/>
+  <text x="410.0" y="275.0" font-size="12" font-weight="600" fill="#16a34a" text-anchor="middle">✓ calls</text>
+  <text x="410.0" y="290.0" font-size="12" font-weight="600" fill="#16a34a" text-anchor="middle">public API</text>
+  <polyline points="742,400 838,400" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#mdc2626)"/>
+  <text x="790.0" y="370.0" font-size="12" font-weight="600" fill="#dc2626" text-anchor="middle">✗ no direct</text>
+  <text x="790.0" y="385.0" font-size="12" font-weight="600" fill="#dc2626" text-anchor="middle">access</text>
+  <rect x="40" y="560" width="1120" height="130" rx="16" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="600.0" y="672.0" font-size="15" font-weight="700" fill="#4c1d95" text-anchor="middle">Database — each module owns its own schema; no module reads another module's tables</text>
+  <rect x="120" y="580" width="200" height="55" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="220.0" y="609.2" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">orders.*</text>
+  <polyline points="220,492 220,578" fill="none" stroke="#334155" stroke-width="2.2" marker-start="url(#m334155)" marker-end="url(#m334155)"/>
+  <rect x="500" y="580" width="200" height="55" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="600.0" y="609.2" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">payments.*</text>
+  <polyline points="600,492 600,578" fill="none" stroke="#334155" stroke-width="2.2" marker-start="url(#m334155)" marker-end="url(#m334155)"/>
+  <rect x="880" y="580" width="200" height="55" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="980.0" y="609.2" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">users.*</text>
+  <polyline points="980,492 980,578" fill="none" stroke="#334155" stroke-width="2.2" marker-start="url(#m334155)" marker-end="url(#m334155)"/>
+  <rect x="30" y="714" width="1140" height="42" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="600.0" y="740.5" font-size="14" fill="#334155" text-anchor="middle"><tspan font-weight="700">Key idea: </tspan>one process = shared blast radius. Enforce boundaries with Spring Modulith / ArchUnit (Java), SPM (iOS).</text>
+</svg>
